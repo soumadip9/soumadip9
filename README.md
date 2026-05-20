@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Soumadip 👋
 
-<!--
-**soumadip9/soumadip9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Backend & AI Developer  
+💻 Tech Stack: FastAPI, Node.js, React.js, MongoDB  
+🤖 Interested in GenAI, Computer Vision & Scalable Systems
 
-Here are some ideas to get you started:
+## Featured Projects
+- FitFlow AI
+- HireSmart AI
+- Password Vault MVP
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Coding Profiles
+- LeetCode: 350+ Problems Solved
