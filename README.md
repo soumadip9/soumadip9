@@ -8,6 +8,3 @@
 - FitFlow AI
 - HireSmart AI
 - Password Vault MVP
-
-## Coding Profiles
-- LeetCode: 350+ Problems Solved
