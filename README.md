@@ -6,5 +6,8 @@
 
 ## Featured Projects
 - FitFlow AI
-- HireSmart AI
-- Password Vault MVP
+- RepoRAG AI
+- Banking Ledger System
+- Password Vault
+- Voting System
+- API Pulse
