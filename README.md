@@ -6,7 +6,7 @@
 
 ## Featured Projects
 - FitFlow AI
-- RepoRAG AI
+- CodePilot
 - Banking Ledger System
 - Password Vault
 - Voting System
