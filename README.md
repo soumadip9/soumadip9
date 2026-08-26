@@ -5,6 +5,7 @@
 🤖 Interested in GenAI, Computer Vision & Scalable Systems
 
 ## Featured Projects
+- Socially - AI Social Media Manager
 - FitFlow AI
 - CodePilot
 - Banking Ledger System
